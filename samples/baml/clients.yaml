@@ -1,0 +1,41 @@
+---
+QWQ32B:
+  provider: openai-generic
+  options: 
+    model: "qwen-qwq-32b" 
+    base_url: "https://api.groq.com/openai/v1"
+    api_key: GROQ_API_KEY
+
+DeepSeekR1:
+  provider: openai-generic   
+  options: 
+    model: "deepseek-ai/DeepSeek-R1" 
+    base_url: "https://api.kluster.ai/v1"
+    api_key: KLUSTERAI_DEEPSEEKR1
+
+Llama3370b8192:
+  provider: openai-generic
+  options: 
+    model: "llama3-70b-8192" 
+    base_url: "https://api.groq.com/openai/v1"
+    api_key: GROQ_API_KEY
+
+
+O3Mini:
+  provider: openai
+  options:
+    model: "o3-mini"
+    api_key: OPENAI_API_KEY
+  
+O3MiniHigh:
+  provider: openai
+  options:
+    model: "o3-mini"
+    api_key: OPENAI_API_KEY
+    reasoning_effort: high
+
+Gpt40Mini:
+  provider: openai
+  options:
+    model: "gpt-4o-mini"
+    api_key: OPENAI_API_KEY

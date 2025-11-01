@@ -1,0 +1,26 @@
+[
+  {
+    "appliesTo": "ListAgents",
+    "count": {
+      "op": "EQ",
+      "value": 0
+    },
+    "original": "If it is ListAgents, there should be 0 agents"
+  },
+  {
+    "appliesTo": "SpecificAgent",
+    "count": {
+      "op": "EQ",
+      "value": 1
+    },
+    "original": "If it is SpecificAgent, there should be exactly 1 agent"
+  },
+  {
+    "appliesTo": "MultiAgent",
+    "count": {
+      "op": "GT",
+      "value": 1
+    },
+    "original": "If it is MultiAgent, there should be MORE THAN ONE agent."
+  }
+]
